@@ -1,0 +1,27 @@
+# ARA 2629 — Landscape Guide · Rain (local-first static page)
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (tests only; no dependencies are required)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Local outing notes, photos and exports — keep personal data out of git
+*.local.md
+outings/
+exports/
+photos/
+
+# Build / deployment artifacts (GitHub Pages serves the repository root)
+dist/
+_site/
+.cache/
